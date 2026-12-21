@@ -17,26 +17,40 @@ main{max-width:720px;margin:0 auto;padding:28px 18px 60px}h1{font-size:30px;line
 
 <section id="fr">
 <h1>Politique de confidentialité</h1>
-<p class="note">Application « Sidna Romdhane » · dernière mise à jour : décembre 2026</p>
+<p class="note">Application « Sidna Romdhane » · dernière mise à jour : 21 décembre 2026</p>
 
 <h2>En bref</h2>
-<p>L'application fonctionne entièrement <b>sans compte</b>. Si vous choisissez de vous connecter avec Google, nous conservons uniquement ce qu'il faut pour retrouver vos réglages et votre progression sur un autre téléphone. Nous ne vendons aucune donnée.</p>
+<p>L'application fonctionne entièrement <b>sans compte</b>. Si vous autorisez les notifications, votre téléphone reçoit un identifiant technique de Google pour recevoir nos messages. Si vous choisissez de vous connecter avec Google, nous conservons uniquement ce qu'il faut pour retrouver vos réglages, votre progression et votre suivi sur un autre téléphone. Nous ne vendons aucune donnée.</p>
 
 <h2>Données traitées sans compte</h2>
-<p>Vos réglages (ville, langue, apparence, alertes), votre progression de lecture du Coran, vos séries et votre liste de courses restent <b>uniquement sur votre téléphone</b>. La ville est choisie dans une liste : l'application n'utilise pas la localisation GPS. Les alertes (imsak, iftar, prières, séries) sont programmées localement sur le téléphone.</p>
+<p>Vos réglages (ville, langue, apparence, alertes, voix de l'adhan), votre progression de lecture du Coran, votre suivi du jeûne et des prières, vos séries, les restaurants et traiteurs que vous ajoutez et votre liste de courses restent <b>uniquement sur votre téléphone</b>. La ville est choisie dans une liste : l'application n'utilise pas la localisation GPS.</p>
+<p>Les alertes d'horaires (imsak, iftar, prières, dernier tiers de la nuit, rappel la veille d'un jeûne, séries) sont programmées localement sur le téléphone et ne passent par aucun serveur.</p>
+
+<h2>Suivi du jeûne et des prières</h2>
+<p>Si vous l'utilisez, le suivi enregistre pour chaque jour de Ramadan : si vous avez jeûné, la raison choisie si vous n'avez pas jeûné (maladie, voyage, excuse ou autre), les prières, le tarawih, le qiyam et le juz' lu. Ces informations sont facultatives et ne servent qu'à afficher votre propre suivi. Sans compte, elles restent sur votre téléphone. Avec un compte, elles sont copiées avec vos réglages pour la synchronisation (voir plus bas). Elles ne sont jamais utilisées pour vous cibler, ni montrées à quelqu'un d'autre.</p>
+
+<h2>Messages push</h2>
+<p>Quand vous autorisez les notifications, l'application s'inscrit au service Firebase Cloud Messaging de Google. Votre téléphone reçoit alors un identifiant technique (jeton d'appareil), géré par Google, qui permet de lui envoyer des messages. L'application l'abonne à un canal commun à tous les utilisateurs : nous envoyons les mêmes annonces à tout le monde (nouveautés, messages de Ramadan), sans ciblage personnel et sans lien avec votre compte ou votre suivi.</p>
+<p>Pour ne plus recevoir ces messages, désactivez les notifications de l'application dans les réglages du téléphone, ou seulement la catégorie « Annonces ». Désactiver toutes les notifications coupe aussi les alertes d'horaires.</p>
 
 <h2>Données traitées si vous vous connectez avec Google</h2>
 <ul>
 <li>Identifiant de compte, adresse e-mail et nom fournis par Google ;</li>
-<li>une copie de vos réglages et de votre progression (khatma, marque-page, séries, adresses de restaurants ajoutées, nombre de personnes) pour les synchroniser.</li>
+<li>une copie de vos réglages et de votre progression (khatma, marque-page, lecture choisie, séries, restaurants ajoutés, nombre de personnes, jours de jeûne prévus) et de votre suivi du jeûne et des prières, pour les synchroniser.</li>
 </ul>
+<p>Les traiteurs que vous ajoutez ne sont pas synchronisés : ils restent sur votre téléphone.</p>
 <p>Ces données sont hébergées par Google Firebase (Authentication et Cloud Firestore), sur des serveurs qui peuvent se trouver hors de Tunisie. Elles ne servent qu'à faire fonctionner la synchronisation.</p>
 
 <h2>Ce que nous ne faisons pas</h2>
 <p>Pas de publicité ciblée, pas d'outil de statistiques ou de pistage, pas d'accès à la localisation, aux contacts, aux photos ou au micro. Aucune donnée n'est vendue ni partagée avec des tiers à des fins commerciales.</p>
 
 <h2>Services tiers</h2>
-<p>Les polices de caractères sont chargées depuis Google Fonts, qui reçoit l'adresse IP de l'appareil comme pour toute page web. Les boutons « Carrefour », « Monoprix · Glovo » et « WhatsApp » ouvrent des services tiers qui ont leurs propres règles de confidentialité. L'application ne leur transmet aucune donnée de votre compte.</p>
+<ul>
+<li>Google Firebase (Authentication, Cloud Firestore, Cloud Messaging) : connexion facultative, synchronisation et messages push, comme décrit plus haut.</li>
+<li>Google Fonts : les polices de caractères sont chargées depuis Google Fonts, qui reçoit l'adresse IP de l'appareil comme pour toute page web.</li>
+<li>Les boutons « Carrefour », « Monoprix · Glovo » et « WhatsApp » ouvrent des services tiers qui ont leurs propres règles de confidentialité. L'application ne leur transmet aucune donnée de votre compte.</li>
+</ul>
+<p>Le texte du Coran et ses polices sont inclus dans l'application.</p>
 
 <h2>Sécurité</h2>
 <p>Les échanges avec Firebase sont chiffrés (HTTPS). Chaque compte ne peut lire et modifier que ses propres données.</p>
@@ -45,11 +59,12 @@ main{max-width:720px;margin:0 auto;padding:28px 18px 60px}h1{font-size:30px;line
 <p>L'application s'adresse à un public général et ne collecte pas sciemment de données d'enfants de moins de 13 ans. La connexion Google est facultative.</p>
 
 <h2>Durée de conservation et suppression</h2>
-<p>Les données du compte sont conservées tant que le compte existe. Vous pouvez les supprimer à tout moment :</p>
+<p>Les données du compte, suivi compris, sont conservées tant que le compte existe. Vous pouvez les supprimer à tout moment :</p>
 <ul>
 <li>dans l'application : <b>Réglages ⚙ → Mon compte → Supprimer mon compte</b> (suppression immédiate) ;</li>
 <li>sans l'application : voir la page <a href="suppression-compte.html">Supprimer mon compte</a> (traitement sous 30 jours).</li>
 </ul>
+<p>Les données gardées sur le téléphone sont effacées en désinstallant l'application. Le jeton de messages push cesse de servir quand vous désinstallez l'application ou coupez ses notifications.</p>
 
 <h2>Vos droits</h2>
 <p>Vous pouvez demander l'accès, la rectification ou la suppression de vos données en écrivant à <b>sourta.apps@gmail.com</b>. Conformément à la loi organique tunisienne n° 2004-63 relative à la protection des données à caractère personnel, vous pouvez aussi saisir l'Instance nationale de protection des données personnelles (INPDP).</p>
@@ -65,23 +80,44 @@ main{max-width:720px;margin:0 auto;padding:28px 18px 60px}h1{font-size:30px;line
 
 <section id="ar" class="ar" lang="ar">
 <h1>سياسة الخصوصية</h1>
-<p class="note">تطبيق «سيدنا رمضان» · آخر تحديث: ديسمبر 2026</p>
+<p class="note">تطبيق «سيدنا رمضان» · آخر تحديث: 21 ديسمبر 2026</p>
 <h2>باختصار</h2>
-<p>يعمل التطبيق كاملًا <b>بدون حساب</b>. إذا اخترت تسجيل الدخول بحساب Google، نحتفظ فقط بما يلزم لاسترجاع إعداداتك وتقدّمك في هاتف آخر. لا نبيع أي بيانات.</p>
+<p>يعمل التطبيق كاملًا <b>بدون حساب</b>. إذا سمحت بالإشعارات، يحصل هاتفك على معرّف تقني من Google لاستقبال رسائلنا. وإذا اخترت تسجيل الدخول بحساب Google، نحتفظ فقط بما يلزم لاسترجاع إعداداتك وتقدّمك ومتابعتك في هاتف آخر. لا نبيع أي بيانات.</p>
 <h2>بدون حساب</h2>
-<p>تبقى إعداداتك (المدينة، اللغة، المظهر، التنبيهات) وتقدّمك في قراءة القرآن ومسلسلاتك وقائمة مشترياتك <b>في هاتفك فقط</b>. تُختار المدينة من قائمة، ولا يستعمل التطبيق تحديد الموقع. التنبيهات مبرمجة محليًا في الهاتف.</p>
+<p>تبقى إعداداتك (المدينة، اللغة، المظهر، التنبيهات، صوت الأذان) وتقدّمك في قراءة القرآن ومتابعتك للصيام والصلاة ومسلسلاتك والمطاعم ومحلّات الأطباق الجاهزة التي تضيفها وقائمة مشترياتك <b>في هاتفك فقط</b>. تُختار المدينة من قائمة، ولا يستعمل التطبيق تحديد الموقع.</p>
+<p>تنبيهات المواقيت (الإمساك، الإفطار، الصلوات، الثلث الأخير من الليل، التذكير ليلة الصيام، المسلسلات) مبرمجة محليًا في الهاتف ولا تمرّ عبر أي خادم.</p>
+<h2>متابعة الصيام والصلاة</h2>
+<p>إذا استعملتها، تسجّل المتابعة لكل يوم من رمضان: هل صمت، والسبب الذي تختاره إن لم تصم (مرض، سفر، عذر أو سبب آخر)، والصلوات، والتراويح، وقيام الليل، والجزء الذي قرأته. هذه المعلومات اختيارية، ولا تُستعمل إلا لعرض متابعتك أنت. بدون حساب تبقى في هاتفك، ومع الحساب تُنسخ مع إعداداتك للمزامنة (انظر أدناه). لا تُستعمل أبدًا لاستهدافك، ولا يطّلع عليها أحد غيرك.</p>
+<h2>الرسائل الفورية (الإشعارات)</h2>
+<p>عندما تسمح بالإشعارات، يشترك التطبيق في خدمة Firebase Cloud Messaging التابعة لـGoogle. يحصل هاتفك عندئذ على معرّف تقني (رمز الجهاز) تديره Google ويسمح بإرسال الرسائل إليه. يشترك التطبيق في قناة واحدة لجميع المستخدمين: نرسل نفس الإعلانات للجميع (مستجدّات التطبيق، رسائل رمضان)، دون أي استهداف شخصي ودون ربطها بحسابك أو بمتابعتك.</p>
+<p>لإيقاف هذه الرسائل، عطّل إشعارات التطبيق من إعدادات الهاتف، أو صنف «الإعلانات» فقط. تعطيل كل الإشعارات يوقف أيضًا تنبيهات المواقيت.</p>
 <h2>عند تسجيل الدخول بحساب Google</h2>
-<p>معرّف الحساب والبريد الإلكتروني والاسم الذي توفّره Google، ونسخة من إعداداتك وتقدّمك لمزامنتها. تُخزَّن هذه البيانات لدى Google Firebase على خوادم قد تكون خارج تونس، ولا تُستعمل إلا للمزامنة.</p>
+<ul>
+<li>معرّف الحساب والبريد الإلكتروني والاسم الذي توفّره Google؛</li>
+<li>نسخة من إعداداتك وتقدّمك (الختمة، علامة القراءة، الرواية المختارة، المسلسلات، المطاعم التي أضفتها، عدد الأشخاص، أيام الصيام المبرمجة) ومن متابعتك للصيام والصلاة، لمزامنتها.</li>
+</ul>
+<p>محلّات الأطباق الجاهزة التي تضيفها لا تُزامَن، وتبقى في هاتفك.</p>
+<p>تُخزَّن هذه البيانات لدى Google Firebase (Authentication وCloud Firestore) على خوادم قد تكون خارج تونس، ولا تُستعمل إلا للمزامنة.</p>
 <h2>ما لا نفعله</h2>
-<p>لا إشهار موجّه، لا أدوات إحصاء أو تتبّع، ولا وصول إلى الموقع أو جهات الاتصال أو الصور أو الميكروفون. لا نبيع أي بيانات ولا نشاركها لأغراض تجارية.</p>
+<p>لا إشهار موجّه، لا أدوات إحصاء أو تتبّع، ولا وصول إلى الموقع أو جهات الاتصال أو الصور أو الميكروفون. لا نبيع أي بيانات ولا نشاركها مع أطراف أخرى لأغراض تجارية.</p>
 <h2>خدمات خارجية</h2>
-<p>تُحمَّل الخطوط من Google Fonts التي تتلقّى عنوان IP للجهاز. أزرار «Carrefour» و«Monoprix · Glovo» و«واتساب» تفتح خدمات خارجية لها سياساتها الخاصة، ولا يرسل لها التطبيق أي بيانات من حسابك.</p>
+<ul>
+<li>Google Firebase (Authentication وCloud Firestore وCloud Messaging): تسجيل الدخول الاختياري والمزامنة والرسائل الفورية، كما هو موضّح أعلاه.</li>
+<li>Google Fonts: تُحمَّل الخطوط من Google Fonts التي تتلقّى عنوان IP للجهاز كما في أي صفحة ويب.</li>
+<li>أزرار «Carrefour» و«Monoprix · Glovo» و«واتساب» تفتح خدمات خارجية لها سياساتها الخاصة، ولا يرسل لها التطبيق أي بيانات من حسابك.</li>
+</ul>
+<p>نصّ المصحف وخطوطه مضمّنة في التطبيق.</p>
 <h2>الأمان</h2>
 <p>الاتصال مع Firebase مشفّر (HTTPS)، وكل حساب لا يمكنه الاطّلاع أو التعديل إلا على بياناته.</p>
 <h2>الأطفال</h2>
 <p>التطبيق موجّه للعموم ولا يجمع عن قصد بيانات أطفال دون 13 سنة. تسجيل الدخول اختياري.</p>
-<h2>الحذف</h2>
-<p>داخل التطبيق: <b>الإعدادات ⚙ ← حسابي ← حذف حسابي</b> (حذف فوري)، أو عبر صفحة <a href="suppression-compte.html">حذف الحساب</a> (خلال 30 يومًا).</p>
+<h2>مدّة الحفظ والحذف</h2>
+<p>تُحفظ بيانات الحساب، بما فيها المتابعة، ما دام الحساب موجودًا. يمكنك حذفها في أي وقت:</p>
+<ul>
+<li>داخل التطبيق: <b>الإعدادات ⚙ ← حسابي ← حذف حسابي</b> (حذف فوري)؛</li>
+<li>بدون التطبيق: عبر صفحة <a href="suppression-compte.html">حذف الحساب</a> (خلال 30 يومًا).</li>
+</ul>
+<p>البيانات المحفوظة في الهاتف تُمحى بإلغاء تثبيت التطبيق. ويتوقّف استعمال رمز الإشعارات عند إلغاء التثبيت أو تعطيل إشعارات التطبيق.</p>
 <h2>حقوقك</h2>
 <p>يمكنك طلب الاطّلاع على بياناتك أو تصحيحها أو حذفها بمراسلة <b>sourta.apps@gmail.com</b>، ويمكنك أيضًا التوجّه إلى الهيئة الوطنية لحماية المعطيات الشخصية طبقًا للقانون الأساسي عدد 63 لسنة 2004.</p>
 <h2>التغييرات</h2>
